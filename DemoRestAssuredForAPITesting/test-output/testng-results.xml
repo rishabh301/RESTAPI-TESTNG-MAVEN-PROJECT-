@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-07T10:38:01 IST" name="Default suite" finished-at="2026-01-07T10:38:04 IST" duration-ms="2593">
+    <groups>
+    </groups>
+    <test started-at="2026-01-07T10:38:01 IST" name="Default test" finished-at="2026-01-07T10:38:04 IST" duration-ms="2593">
+      <class name="com.ibm.climate.CityClimateTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.ibm.climate.CityClimateTest@443118b0]" started-at="2026-01-07T10:38:01 IST" name="setup" finished-at="2026-01-07T10:38:02 IST" duration-ms="552" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testPostStock()[pri:1, instance:com.ibm.climate.CityClimateTest@443118b0]" started-at="2026-01-07T10:38:02 IST" name="testPostStock" finished-at="2026-01-07T10:38:03 IST" duration-ms="1805" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPostStock -->
+        <test-method signature="testGetAllStocks()[pri:2, instance:com.ibm.climate.CityClimateTest@443118b0]" started-at="2026-01-07T10:38:03 IST" name="testGetAllStocks" finished-at="2026-01-07T10:38:03 IST" duration-ms="56" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetAllStocks -->
+        <test-method signature="testGetStockById()[pri:3, instance:com.ibm.climate.CityClimateTest@443118b0]" started-at="2026-01-07T10:38:03 IST" name="testGetStockById" finished-at="2026-01-07T10:38:04 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetStockById -->
+        <test-method signature="testPatchStock()[pri:4, instance:com.ibm.climate.CityClimateTest@443118b0]" started-at="2026-01-07T10:38:04 IST" name="testPatchStock" finished-at="2026-01-07T10:38:04 IST" duration-ms="39" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPatchStock -->
+        <test-method signature="testPutStock()[pri:5, instance:com.ibm.climate.CityClimateTest@443118b0]" started-at="2026-01-07T10:38:04 IST" name="testPutStock" finished-at="2026-01-07T10:38:04 IST" duration-ms="50" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPutStock -->
+        <test-method signature="testDeleteStock()[pri:6, instance:com.ibm.climate.CityClimateTest@443118b0]" started-at="2026-01-07T10:38:04 IST" name="testDeleteStock" finished-at="2026-01-07T10:38:04 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteStock -->
+      </class> <!-- com.ibm.climate.CityClimateTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
